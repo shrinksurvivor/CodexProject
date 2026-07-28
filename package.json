@@ -1,0 +1,17 @@
+{
+  "name": "trinken",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": ["social", "discord", "youtube", "dark-theme"],
+  "author": "",
+  "license": "ISC",
+  "description": "Trinken - A new social web experience with Discord and YouTube-inspired interface",
+  "devDependencies": {
+    "vite": "^8.1.5"
+  }
+}
